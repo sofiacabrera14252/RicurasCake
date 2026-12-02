@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root
+{--pink:#4ba5c9;
+    --pink-dark:#15526e;
+    --cream:#ffebdb;
+    --ink:#39252d}
+*{box-sizing:border-box}
+body
+{font-family:'DM Sans',sans-serif;
+    color:var(--ink);
+    background:#ffffff}
+
+.navbar-cake
+{background:var(--pink-dark);
+    box-shadow:0 3px 15px #00000018}
+.navbar-brand
+{font-family:'Playfair Display',serif;
+    font-size:1.5rem}
+
+.hero-section
+{padding:115px 0 125px;background:linear-gradient(90deg,#2e1724c9,#2e172450),
+    url('https://i.pinimg.com/736x/f8/30/2c/f8302c7a0898f309c254575420a08571.jpg') center/cover;
+    color:white}
+
+.hero-section 
+    .lead
+    {max-width:650px}
+    .eyebrow
+    {text-transform:uppercase;letter-spacing:3px;
+        font-size:.78rem;
+        font-weight:700;
+        color:#d18263}
+
+.hero-section 
+.eyebrow
+{color:#dcf8ff}
+.section-title
+{font-family:'Playfair Display',serif;
+    font-weight:700;color:var(--pink-dark)}
+
+    .section-copy
+    {max-width:720px;
+        line-height:1.8;
+        color:#6e4c34}
+
+.section-soft
+{background:var(--cream)}
+
+.btn-cake
+{background:var(--pink);
+    border-color:var(--pink);
+    color:#fff;
+    font-weight:700;
+    padding:.7rem 1.35rem}
+
+    .btn-cake:hover
+    {background:var(--pink-dark);
+        border-color:var(--pink-dark);
+        color:#fff}
+
+.product-card
+{height:100%;
+    border:0;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 28px #5d263012;
+    transition:transform .2s,
+    box-shadow .2s}
+
+.product-card:hover
+{transform:translateY(-5px);
+    box-shadow:0 14px 35px #5d263022}
+
+.btn-dulce 
+    {background-color: #698ed2;
+    color: rgb(255, 255, 255);
+    }
+
+.btn-dulce:hover
+    {background-color: #448ca9;
+    color: rgb(255, 255, 255);
+    }
+
+.product-card img
+    {height:220px;
+    object-fit:cover}
+
+.product-card 
+    .card-body
+    {padding:1.25rem}
+
+.product-card 
+    .card-title
+    {font-family:'Playfair Display',serif;
+        font-weight:700}
+
+.product-price
+    {color:var(--pink);
+        font-weight:700;
+        font-size:1.1rem}
+
+i[class^="fa-brands"]
+    {color:var(--cream)}
+
+.promo-box
+    {padding:3.5rem 1.5rem;
+        border-radius:22px;
+        background:linear-gradient(120deg,#a2e4f8,#4487c5);
+        color:white}
+
+.footer-cake
+    {background:#15526e;
+        color:#ecf7fc}
+
+.catalog-hero
+    {padding:65px 0;
+        background:var(--cream)}
+
+.cart-row
+    {display:flex;align-items:center;
+        justify-content:space-between;
+        gap:12px;padding:12px 0;
+        border-bottom:1px solid #eee}
+
+.cart-row small
+    {color:#806e75}
+
+.qty-controls
+    {display:flex;
+        align-items:center;
+        gap:8px}
+
+.qty-controls button
+    {border:1px solid #bdd8e3;
+        background:#fff;
+        border-radius:7px;
+        width:30px;
+        height:30px;
+        color:var(--pink-dark)}
+
+.modal-content 
+    {border:0;
+    border-radius:16px;
+    overflow:hidden}
+
+.modal-header
+    {background:var(--cream)}
+
+.nav-pills 
+.nav-link.active{background:var(--pink)}
+@media(max-width:576px){
+.hero-section{padding:80px 0}
+.hero-section h1{font-size:2.5rem}
+.product-card img{height:190px}}
